@@ -28,7 +28,7 @@ app.post("/upload", upload.single("image"), (req, res) => {
 // --- example products route ---
 const products = [
   { id: 1, name: "Custom Mug", image: "/uploads/sample1.jpg", price: 199 },
-  { id: 2, name: "T-Shirt Print", image: "/uploads/sample2.jpg", price: 399 },
+  { id: 2, name: "T-Shirt Print", image: "/uploads/sample2.jpg", price: 39 },
 ];
 
 app.get("/products", (req, res) => {
@@ -36,3 +36,4 @@ app.get("/products", (req, res) => {
 });
 
 app.listen(10000, () => console.log("✅ Server running on port 10000"));
+
